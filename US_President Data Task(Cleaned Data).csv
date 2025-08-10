@@ -1,0 +1,48 @@
+S.No.,president,party,vice,salary,date updated,date created
+1,George Washington,Nonpartisan,John Adams,5000,7/14/2021,3/4/2012
+2,John Adams,Federalist,John Adams,10000,7/14/2021,3/4/2012
+3,Thomas Jefferson,Democratic,Thomas Jefferson,15000,7/14/2021,3/4/2012
+4,James Madison,Democratic,Aaron Burr,20000,7/14/2021,3/4/2012
+5,James Monroe,Democratic,George Clinton,25000,7/14/2021,3/4/2012
+6,John Quincy Adams,Democratic,Daniel D. Tompkins,30000,7/14/2021,3/4/2012
+7,Andrew Jackson,Democratic,John C. Calhoun,35000,7/14/2021,3/4/2012
+8,Martin Van Buren,Democratic,John C. Calhoun,40000,7/14/2021,3/4/2012
+9,William Henry Harrison,Whig,Richard Mentor Johnson,45000,7/14/2021,3/4/2012
+10,John Tyler,Whig   ,John Tyler,50000,7/14/2021,3/4/2012
+11,James K. Polk,Democratic,Office vacant,55000,7/14/2021,3/4/2012
+12,Zachary Taylor,Whig,George M. Dallas,60000,7/14/2021,3/4/2012
+13,Millard Fillmore,Whig,Millard Fillmore,65000,7/14/2021,3/4/2012
+14,Franklin Pierce,Democratic,Office vacant,75000,7/14/2021,3/4/2012
+15,James Buchanan,Democratic,William R. King,85000,7/14/2021,3/4/2012
+16,Abraham Lincoln,Republican,John C. Breckinridge,95000,7/14/2021,3/4/2012
+17,Andrew Johnson,Democratic,Hannibal Hamlin,105000,7/14/2021,3/4/2012
+18,Ulysses S. Grant,Republican,Office vacant,115000,7/14/2021,3/4/2012
+19,Rutherford B. Hayes,Republican,Schuyler Colfax,125000,7/14/2021,3/4/2012
+20,James A. Garfield,Republican,William A. Wheeler,135000,7/14/2021,3/4/2012
+21,Chester A. Arthur,Republican,Chester A. Arthur,145000,7/14/2021,3/4/2012
+22,Grover Cleveland,Democratic,Office vacant,155000,7/14/2021,3/4/2012
+23,Benjamin Harrison,Republican,Thomas A. Hendricks,165000,7/14/2021,3/4/2012
+24,Grover Cleveland,Democratic,Levi P. Morton,175000,7/14/2021,3/4/2012
+25,William Mckinley,Republican,Adlai Stevenson,185000,7/14/2021,3/4/2012
+26,Theodore Roosevelt,Republican,Garret Hobart,195000,7/14/2021,3/4/2012
+27,William Howard Taft,Republican,Office vacant,205000,7/14/2021,3/4/2012
+28,Woodrow Wilson,Democratic,James S. Sherman,225000,7/14/2021,3/4/2012
+28,Woodrow Wilson,Democratic,Thomas R. Marshall,225000,7/14/2021,3/4/2012
+29,Warren G. Harding,Republican,Thomas R. Marshall,235000,7/14/2021,3/4/2012
+30,Calvin Coolidge,Republican,Calvin Coolidge,245000,7/14/2021,3/4/2012
+31,Herbert Hoover,Republican,Office vacant,255000,7/14/2021,3/4/2012
+32,Franklin D. Roosevelt,Democratic,Charles Curtis,265000,7/14/2021,3/4/2012
+33,Harry S. Truman,Democratic,John Nance Garner,275000,7/14/2021,3/4/2012
+34,Dwight D. Eisenhower,Republican,Office vacant,285000,7/14/2021,3/4/2012
+35,John F. Kennedy,Democratic,Richard Nixon,295000,7/14/2021,3/4/2012
+36,Lyndon B. Johnson,Democratic,Lyndon B. Johnson,305000,7/14/2021,3/4/2012
+37,Richard Nixon,Republican,Office vacant,315000,7/14/2021,3/4/2012
+38,Gerald Ford,Republican,Spiro Agnew,325000,7/14/2021,3/4/2012
+39,Jimmy Carter,Democratic,Office vacant,335000,7/14/2021,3/4/2012
+40,Ronald Reagan,Republican,Walter Mondale,345000,7/14/2021,3/4/2012
+41,George H. W. Bush,Republican,George H. W. Bush,355000,7/14/2021,3/4/2012
+42,Bill Clinton,Democratic,Dan Quayle,365000,7/14/2021,3/4/2012
+43,George W. Bush,Republican,Al Gore,375000,7/14/2021,3/4/2012
+44,Barack Obama,Democratic,Dick Cheney,395000,7/14/2021,2/1/2020
+45,Donald Trump,Republican,Joe Biden,405000,7/14/2021,"Saturday, February 1, 2020"
+,,,Mike Pence,,,
